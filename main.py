@@ -2,7 +2,6 @@ import os
 from urllib.parse import urlparse, parse_qs
 
 import streamlit as st
-from dotenv import load_dotenv
 from youtube_transcript_api import (
     YouTubeTranscriptApi,
     TranscriptsDisabled,
@@ -25,7 +24,6 @@ from langchain_mistralai import ChatMistralAI
 # =========================
 # Load Environment Variables
 # =========================
-load_dotenv()
 
 if not os.getenv("MISTRAL_API_KEY"):
     st.error("MISTRAL_API_KEY not found in .env file")
